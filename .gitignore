@@ -1,0 +1,10 @@
+# Baseline
+__pycache__/
+.ruff_cache/
+.venv/
+.vscode/
+.env
+node_modules/
+
+# Project
+infected_scripts/
